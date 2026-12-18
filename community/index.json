@@ -1,5 +1,26 @@
 {
-    "version": 1,
-    "generatedAt": "2026-12-18T00:00:00Z",
-    "items": []
+  "version": 1,
+  "generatedAt": "2026-12-18T11:50:16.538Z",
+  "items": [
+    {
+      "id": "0babde0348e24e017d896cbbe7fb77c3",
+      "type": "work",
+      "title": "基岩征服旅（电脑版基准 · 506宽）",
+      "description": "444",
+      "language": "zh_CN",
+      "author": "444",
+      "license": "可作为模板修改（须署名）",
+      "requiredAddons": [
+        "444"
+      ],
+      "hasScripts": true,
+      "screenshots": [
+        "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-0babde0348e24e017d896cbbe7fb77c3/screenshot_0.png"
+      ],
+      "downloads": {
+        "pc": "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-0babde0348e24e017d896cbbe7fb77c3/mcaddon_pc.mcaddon"
+      },
+      "approvedAt": "2026-12-18T11:50:15Z"
+    }
+  ]
 }
