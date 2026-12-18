@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T11:55:39.513Z",
+  "generatedAt": "2026-12-18T12:35:54.237Z",
   "items": [
     {
       "id": "d40d42568cb36a89b625f4db6887850c",
@@ -18,7 +18,7 @@
         "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-d40d42568cb36a89b625f4db6887850c/screenshot_0.png"
       ],
       "downloads": {
-        "backup": "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-d40d42568cb36a89b625f4db6887850c/backup.json"
+        "backup": "https://zanesu154-rgb.github.io/BTB-Community/community/templates/d40d42568cb36a89b625f4db6887850c.json"
       },
       "approvedAt": "2026-12-18T11:55:23Z"
     }
