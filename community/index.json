@@ -1,24 +1,5 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T07:22:58.330Z",
-  "items": [
-    {
-      "id": "4645d163c2d176d062dcb8c0f9266a20",
-      "type": "work",
-      "title": "TEST",
-      "description": "TEST",
-      "language": "zh_CN",
-      "author": "dOSimonOb",
-      "license": "仅供下载游玩",
-      "requiredAddons": [],
-      "hasScripts": true,
-      "screenshots": [
-        "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-4645d163c2d176d062dcb8c0f9266a20/screenshot_0.png"
-      ],
-      "downloads": {
-        "pc": "https://github.com/zanesu154-rgb/BTB-Community/releases/download/sub-4645d163c2d176d062dcb8c0f9266a20/mcaddon_pc.mcaddon"
-      },
-      "approvedAt": "2026-12-26T07:22:56Z"
-    }
-  ]
+  "generatedAt": "2026-12-26T07:25:44.613Z",
+  "items": []
 }
